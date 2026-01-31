@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElétricaPro | Soluções Elétricas Profissionais</title>
+  <link rel="stylesheet" href="../css/eletrica.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <header class="header">
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <svg width="50" height="50" viewBox="0 0 100 100" fill="none">
+            <circle cx="50" cy="50" r="40" stroke="#FFB800" stroke-width="4"/>
+            <path d="M50 20 L45 45 L60 40 L40 70 L45 50 L30 55 Z" fill="#FFB800"/>
+          </svg>
+          <span>ElétricaPro</span>
+        </div>
+        
+        <ul class="nav-menu">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        
+        <button class="btn-emergency">Emergência 24h</button>
+        
+        <button class="menu-toggle" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Soluções Elétricas Profissionais</h1>
+      <p class="hero-subtitle">Instalações, manutenção e projetos elétricos com segurança e qualidade</p>
+      <div class="hero-features">
+        <div class="hero-feature">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <span>Atendimento 24h</span>
+        </div>
+        <div class="hero-feature">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <span>Eletricistas Certificados</span>
+        </div>
+        <div class="hero-feature">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <span>Garantia de 1 Ano</span>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <button class="btn-hero-primary" onclick="scrollToSection('contato')">Solicitar Orçamento</button>
+        <button class="btn-hero-secondary" onclick="scrollToSection('servicos')">Nossos Serviços</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-subtitle">Soluções completas em instalações elétricas para residências, comércio e indústria</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </div>
+          <h3>Instalações Residenciais</h3>
+          <p>Instalação completa de sistemas elétricos para casas e apartamentos com materiais de primeira linha</p>
+          <ul class="service-list">
+            <li>Quadros de distribuição</li>
+            <li>Tomadas e interruptores</li>
+            <li>Iluminação LED</li>
+            <li>Sistemas de segurança</li>
+          </ul>
+          <button class="btn-service" onclick="openServiceModal('Instalações Residenciais')">Saiba Mais</button>
+        </div>
+
+        <div class="service-card featured">
+          <div class="service-badge">Mais Procurado</div>
+          <div class="service-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+          </div>
+          <h3>Instalações Comerciais</h3>
+          <p>Projetos elétricos para estabelecimentos comerciais com foco em eficiência e segurança</p>
+          <ul class="service-list">
+            <li>Rede elétrica trifásica</li>
+            <li>Iluminação comercial</li>
+            <li>Sistema de ar-condicionado</li>
+            <li>Infraestrutura de TI</li>
+          </ul>
+          <button class="btn-service" onclick="openServiceModal('Instalações Comerciais')">Saiba Mais</button>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="3" y1="9" x2="21" y2="9"></line>
+              <line x1="9" y1="21" x2="9" y2="9"></line>
+            </svg>
+          </div>
+          <h3>Instalações Industriais</h3>
+          <p>Soluções robustas para ambientes industriais com alta demanda de energia</p>
+          <ul class="service-list">
+            <li>Painéis elétricos industriais</li>
+            <li>Infraestrutura de máquinas</li>
+            <li>Manutenção preventiva</li>
+            <li>Laudos técnicos</li>
+          </ul>
+          <button class="btn-service" onclick="openServiceModal('Instalações Industriais')">Saiba Mais</button>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2v6m0 4v10"></path>
+              <path d="M17 7l-5-5-5 5"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </div>
+          <h3>Energia Solar</h3>
+          <p>Instalação de sistemas fotovoltaicos para economia de energia</p>
+          <ul class="service-list">
+            <li>Projeto solar completo</li>
+            <li>Instalação de painéis</li>
+            <li>Inversor e estruturas</li>
+            <li>Homologação na concessionária</li>
+          </ul>
+          <button class="btn-service" onclick="openServiceModal('Energia Solar')">Saiba Mais</button>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <h3>Manutenção Preventiva</h3>
+          <p>Inspeções periódicas para evitar problemas e garantir segurança</p>
+          <ul class="service-list">
+            <li>Análise de instalações</li>
+            <li>Medição de carga</li>
+            <li>Limpeza de quadros</li>
+            <li>Relatórios técnicos</li>
+          </ul>
+          <button class="btn-service" onclick="openServiceModal('Manutenção Preventiva')">Saiba Mais</button>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+              <line x1="12" y1="9" x2="12" y2="13"></line>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+          </div>
+          <h3>Emergências 24h</h3>
+          <p>Atendimento imediato para problemas elétricos urgentes</p>
+          <ul class="service-list">
+            <li>Curto-circuito</li>
+            <li>Falta de energia</li>
+            <li>Disjuntores queimados</li>
+            <li>Fios expostos</li>
+          </ul>
+          <button class="btn-service emergency" onclick="openEmergencyModal()">Ligar Agora</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="differentials" id="diferenciais">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Por Que Escolher a ElétricaPro?</h2>
+        <p class="section-subtitle">Qualidade, segurança e compromisso em cada projeto</p>
+      </div>
+
+      <div class="differentials-grid">
+        <div class="differential-card">
+          <div class="differential-number">01</div>
+          <h3>Equipe Especializada</h3>
+          <p>Eletricistas certificados e treinados constantemente com as normas técnicas vigentes (NBR 5410)</p>
+        </div>
+
+        <div class="differential-card">
+          <div class="differential-number">02</div>
+          <h3>Materiais de Qualidade</h3>
+          <p>Trabalhamos apenas com marcas reconhecidas no mercado como Tigre, Tramontina, Siemens e Schneider</p>
+        </div>
+
+        <div class="differential-card">
+          <div class="differential-number">03</div>
+          <h3>Garantia Estendida</h3>
+          <p>1 ano de garantia em todos os serviços prestados, com suporte técnico gratuito</p>
+        </div>
+
+        <div class="differential-card">
+          <div class="differential-number">04</div>
+          <h3>Orçamento Transparente</h3>
+          <p>Valores justos sem surpresas. Você sabe exatamente o que está pagando</p>
+        </div>
+
+        <div class="differential-card">
+          <div class="differential-number">05</div>
+          <h3>Pontualidade</h3>
+          <p>Respeitamos seu tempo. Agendamento preciso e execução dentro do prazo</p>
+        </div>
+
+        <div class="differential-card">
+          <div class="differential-number">06</div>
+          <h3>Segurança Total</h3>
+          <p>Seguimos rigorosamente todas as normas de segurança para proteger você e sua família</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projetos">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Projetos Realizados</h2>
+        <p class="section-subtitle">Alguns dos nossos trabalhos de sucesso</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">🏠</div>
+            <div class="project-overlay">
+              <button class="btn-view-project" onclick="viewProject('Residencial Jardins')">Ver Detalhes</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Residencial Jardins</h3>
+            <p class="project-category">Instalação Residencial</p>
+            <p class="project-description">Instalação elétrica completa em casa de 250m² com sistema de automação</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">🏢</div>
+            <div class="project-overlay">
+              <button class="btn-view-project" onclick="viewProject('Escritório Tech')">Ver Detalhes</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Escritório Tech</h3>
+            <p class="project-category">Instalação Comercial</p>
+            <p class="project-description">Projeto elétrico para escritório corporativo de 500m² com 80 estações</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">☀️</div>
+            <div class="project-overlay">
+              <button class="btn-view-project" onclick="viewProject('Solar Residence')">Ver Detalhes</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Solar Residence</h3>
+            <p class="project-category">Energia Solar</p>
+            <p class="project-description">Instalação de sistema fotovoltaico de 10kWp com economia de 90%</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">🏭</div>
+            <div class="project-overlay">
+              <button class="btn-view-project" onclick="viewProject('Indústria Mecânica')">Ver Detalhes</button>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Indústria Mecânica</h3>
+            <p class="project-category">Instalação Industrial</p>
+            <p class="project-description">Infraestrutura elétrica para galpão industrial de 2000m²</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Precisa de um Eletricista Agora?</h2>
+        <p>Nossa equipe está pronta para atender você com rapidez e eficiência</p>
+        <div class="cta-buttons">
+          <button class="btn-cta-primary" onclick="scrollToSection('contato')">Solicitar Orçamento Grátis</button>
+          <button class="btn-cta-secondary" onclick="openEmergencyModal()">Emergência 24h: (11) 3000-0000</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h2>Fale Conosco</h2>
+          <p>Entre em contato e solicite seu orçamento sem compromisso</p>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h4>Endereço</h4>
+                <p>Rua dos Eletricistas, 500<br>São Paulo - SP, 01234-567</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>Telefones</h4>
+                <p>Fixo: (11) 3000-0000<br>WhatsApp: (11) 99999-9999</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">⏰</div>
+              <div>
+                <h4>Horário de Atendimento</h4>
+                <p>Segunda a Sexta: 08h às 18h<br>Sábado: 08h às 13h<br><strong>Emergências: 24h todos os dias</strong></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <h4>E-mail</h4>
+                <p>contato@eletricapro.com.br<br>orcamento@eletricapro.com.br</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-container">
+          <form class="contact-form" id="contact-form">
+            <h3>Solicite seu Orçamento</h3>
+            
+            <div class="form-group">
+              <input type="text" placeholder="Nome Completo *" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <input type="email" placeholder="E-mail *" required>
+              </div>
+              <div class="form-group">
+                <input type="tel" placeholder="Telefone *" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <select required>
+                <option value="">Tipo de Serviço *</option>
+                <option value="residencial">Instalação Residencial</option>
+                <option value="comercial">Instalação Comercial</option>
+                <option value="industrial">Instalação Industrial</option>
+                <option value="solar">Energia Solar</option>
+                <option value="manutencao">Manutenção Preventiva</option>
+                <option value="emergencia">Emergência</option>
+                <option value="outros">Outros</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <textarea placeholder="Descreva seu projeto ou problema *" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Solicitação</button>
+            
+            <p class="form-note">* Responderemos em até 2 horas úteis</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <svg width="40" height="40" viewBox="0 0 100 100" fill="none">
+              <circle cx="50" cy="50" r="40" stroke="#FFB800" stroke-width="4"/>
+              <path d="M50 20 L45 45 L60 40 L40 70 L45 50 L30 55 Z" fill="#FFB800"/>
+            </svg>
+            <span>ElétricaPro</span>
+          </div>
+          <p>Soluções elétricas profissionais com segurança, qualidade e compromisso desde 2010.</p>
+          <div class="certifications">
+            <p><strong>CREA:</strong> 123456/SP</p>
+            <p><strong>CNPJ:</strong> 12.345.678/0001-90</p>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Instalações Residenciais</a></li>
+            <li><a href="#servicos">Instalações Comerciais</a></li>
+            <li><a href="#servicos">Instalações Industriais</a></li>
+            <li><a href="#servicos">Energia Solar</a></li>
+            <li><a href="#servicos">Manutenção Preventiva</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Institucional</h4>
+          <ul>
+            <li><a href="#diferenciais">Sobre Nós</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Trabalhe Conosco</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Redes Sociais</h4>
+          <div class="social-links">
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">YouTube</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ElétricaPro. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h2 id="modal-title">Serviço</h2>
+      <div class="modal-body" id="modal-body">
+      </div>
+    </div>
+  </div>
+
+  <script src="../script/eletrica.js"></script>
+</body>
+</html>
